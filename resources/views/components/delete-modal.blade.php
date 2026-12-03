@@ -5,9 +5,9 @@
     aria-modal="true"
     aria-labelledby="delete-modal-title"
 >
-    <div data-modal-backdrop class="fixed inset-0 bg-slate-900/50 backdrop-blur-xs transition-opacity"></div>
+    <div data-modal-backdrop class="fixed inset-0 bg-gray-900/50 backdrop-blur-xs transition-opacity"></div>
 
-    <div class="relative z-10 w-full max-w-md rounded-2xl border border-slate-200 bg-white p-6 shadow-xl">
+    <div class="relative z-10 w-full max-w-md rounded-2xl border border-gray-200 bg-white p-6 shadow-xl">
         <div class="flex items-start gap-4">
             <div class="flex size-10 shrink-0 items-center justify-center rounded-full bg-rose-100 text-rose-600">
                 <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -15,12 +15,12 @@
                 </svg>
             </div>
             <div class="grow">
-                <h3 id="delete-modal-title" class="text-base font-semibold text-slate-900">
+                <h3 id="delete-modal-title" class="text-base font-semibold text-gray-900">
                     Konfirmasi Hapus Produk
                 </h3>
-                <p class="mt-2 text-sm text-slate-600">
+                <p class="mt-2 text-sm text-gray-600">
                     Apakah Anda yakin ingin menghapus produk
-                    <span id="delete-modal-product-name" class="font-semibold text-slate-900"></span>?
+                    <span id="delete-modal-product-name" class="font-semibold text-gray-900"></span>?
                     Tindakan ini tidak dapat dibatalkan.
                 </p>
             </div>
@@ -32,7 +32,7 @@
             <button
                 type="button"
                 data-modal-cancel
-                class="rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2"
+                class="rounded-lg border border-gray-300 bg-white px-4 py-2 text-sm font-medium text-gray-700 hover:border-green-300 hover:bg-green-50 hover:text-green-700 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 transition-colors"
             >
                 Batal
             </button>

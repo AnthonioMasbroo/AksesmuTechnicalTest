@@ -12,31 +12,26 @@
     @fonts
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
-<body class="min-h-screen bg-slate-50 text-slate-800 antialiased flex flex-col">
-    <header class="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
+<body class="min-h-screen bg-green-50/60 text-gray-800 antialiased flex flex-col">
+    <header class="sticky top-0 z-30 border-b border-green-200/80 bg-white/95 backdrop-blur-sm">
         <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
-            <a href="{{ route('products.index') }}" class="flex items-center gap-3">
-                <span class="flex size-9 items-center justify-center rounded-lg bg-indigo-600 text-white shadow-xs">
-                    <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
-                    </svg>
-                </span>
+            <a href="{{ route('products.index') }}" class="group flex items-center gap-3">
                 <div>
-                    <span class="block text-base font-semibold text-slate-900">Manajemen Produk</span>
-                    <span class="block text-xs text-slate-500">Sistem Inventaris &amp; Katalog</span>
+                    <span class="block text-base font-semibold text-gray-900 group-hover:text-green-700 transition-colors">Manajemen Produk</span>
+                    <span class="block text-xs text-gray-500">Sistem Inventaris &amp; Katalog</span>
                 </div>
             </a>
 
             <nav class="flex items-center gap-3">
                 <a
                     href="{{ route('products.index') }}"
-                    class="rounded-lg px-3 py-2 text-sm font-medium {{ request()->routeIs('products.index', 'home') ? 'bg-slate-100 text-slate-900' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900' }} transition-colors"
+                    class="rounded-lg px-3 py-2 text-sm font-medium {{ request()->routeIs('products.index', 'home') ? 'bg-green-50 text-green-700' : 'text-gray-600 hover:bg-green-50 hover:text-green-700' }} transition-colors"
                 >
                     Daftar Produk
                 </a>
                 <a
                     href="{{ route('products.create') }}"
-                    class="inline-flex items-center gap-1.5 rounded-lg bg-indigo-600 px-3.5 py-2 text-sm font-medium text-white shadow-xs hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition-colors"
+                    class="inline-flex items-center gap-1.5 rounded-lg bg-green-600 px-3.5 py-2 text-sm font-medium text-white shadow-xs hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-green-500 focus:ring-offset-2 transition-colors"
                 >
                     <svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                         <path d="M10.75 4.75a.75.75 0 00-1.5 0v4.5h-4.5a.75.75 0 000 1.5h4.5v4.5a.75.75 0 001.5 0v-4.5h4.5a.75.75 0 000-1.5h-4.5v-4.5z" />
@@ -76,10 +71,9 @@
         {{ $slot }}
     </main>
 
-    <footer class="border-t border-slate-200 bg-white">
-        <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 text-xs text-slate-500 sm:px-6 lg:px-8">
-            <span>Aplikasi CRUD Produk &mdash; Laravel {{ app()->version() }}</span>
-            <span>Tailwind CSS &amp; Blade</span>
+    <footer class="border-t border-green-200/80 bg-white">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 text-xs text-gray-500 sm:px-6 lg:px-8">
+            <span>Technical Test Web Development</span>
         </div>
     </footer>
 </body>
